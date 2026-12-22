@@ -24,3 +24,4 @@ g++ -std=c++17 data_structures_project.cpp -o dispatch_system
 ```
 ## Screenshots
 ![Console Output](console-output.png)
+![Add Emergency Request](add-request.png)
