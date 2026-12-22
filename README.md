@@ -22,3 +22,5 @@ Compile `data_structures_project.cpp` with a C++ compiler (such as `g++` or MSVC
 g++ -std=c++17 data_structures_project.cpp -o dispatch_system
 ./dispatch_system
 ```
+## Screenshots
+![Console Output](console-output.png)
